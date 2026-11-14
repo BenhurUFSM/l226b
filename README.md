@@ -114,8 +114,8 @@ Os assuntos vistos em aula serão listados aqui.
 |    T1 | 17ago,<meio-dia | [invasores do espaço](Trabalhos/t1)
 |    T2 | 2set | [TAD string](Trabalhos/t2)
 |    T3 | 29set | [calculadora](Trabalhos/t3) — avaliação na planilha
-|    T4 | 20nov | [cobrinha](Trabalhos/t4)
-| final | 23nov | entrega final, trabalhos + autoavaliação
+|    T4 | 20nov | [cobrinha](Trabalhos/t4) (foi acrescentada uma seção sobre a entrega)
+| final | 23nov | [entrega final, trabalhos + autoavaliação](Trabalhos/final.md)
 | conversas | 24nov-2dez | conversa individual com o professor, horário marcado após entrega final
 |    ex |  9dez | exame
 

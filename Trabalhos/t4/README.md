@@ -1,5 +1,12 @@
 ## Trabalho 4
 
+### Entrega
+
+Crie uma diretório `entrega-t4` no repositório git da disciplina.
+Dentro, coloque o código desenvolvido para as partes I e II (e se for o caso, III), e o texto com a parte III.
+
+### Descrição
+
 Uma rede neural para jogar o jogo da cobrinha.
 
 Você deve implementar algumas estruturas de dados necessárias para o treinamento e execução de uma rede neural:
