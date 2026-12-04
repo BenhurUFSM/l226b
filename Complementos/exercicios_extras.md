@@ -99,12 +99,12 @@ O que será impresso em cada exercício se ao final cada pilha e cada fila forem
    ```
 5. Ainda na mesma árvore, qual o valor retornado chamando `i(a)`? E `j(a)`?
    ```c
-   void i(árvore *a)
+   int i(árvore *a)
    {
        if (a == NULL) return 1;
        return 2 * a->dado + i(a->dir);
    }
-   void j(árvore *a)
+   int j(árvore *a)
    {
        return a == NULL ? 0 : 1 + j(a->dir) + j(a->esq);
    }
