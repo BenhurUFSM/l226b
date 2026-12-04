@@ -119,6 +119,8 @@ Os assuntos vistos em aula serão listados aqui.
 | conversas | 24nov-2dez | conversa individual com o professor, horário marcado após entrega final
 |    ex |  9dez | exame
 
+Tem uma lista de [exercícios adicionais](Complementos/exercicios_extras.md) em construção.
+
 ## Bibliografia
 
 Os livros abaixo estão disponíveis no [minha biblioteca](https://www.ufsm.br/orgaos-suplementares/biblioteca/e-books-2/), acessível aos alunos da UFSM.
