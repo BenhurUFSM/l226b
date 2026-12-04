@@ -89,6 +89,7 @@ O que será impresso em cada exercício se ao final cada pilha e cada fila forem
        h(a->dir);
        printf("%d ", a->dado);
    }
+
    void h(árvore *a)
    {
        if (a == NULL) return;
@@ -104,8 +105,25 @@ O que será impresso em cada exercício se ao final cada pilha e cada fila forem
        if (a == NULL) return 1;
        return 2 * a->dado + i(a->dir);
    }
+
    int j(árvore *a)
    {
        return a == NULL ? 0 : 1 + j(a->dir) + j(a->esq);
    }
    ```
+6. Uma fila de prioridade é geralmente implementada em uma árvore heap. Nessa árvore, os nós são colocados em um vetor, e a posição de um nó é calculada, economizando-se o espaço para ponteiros e simplificando o gerenciamento da memória utilizada pelos nós da árvore. A seu ver, por que não é usual essa forma de alocação para uma árvore binária de busca?
+7. Implemente uma função recursiva que retorna o maior valor em uma árvore binária (não ABB).
+   Os valores na árvore são inteiros positivos; a função deve retornar -1 caso não encontre o elemento procurado.
+8. Implemente uma função não recursiva que retorna o maior valor em uma ABB.
+   Os valores na árvore são inteiros positivos; a função deve retornar -1 caso não encontre o elemento procurado.
+
+### Grafos
+
+Considere o grafo orientado `AB7, AC2, CD3, DE9, CE1, EB4, DB2, CE8`.
+
+1. O grafo é acíclico?
+2. O grafo é conexo?
+1. O grafo é uma árvore?
+1. Dê um exemplo de ordem topológica para os nós dessa grafo, ou diga por que não é possível.
+3. Mostre uma árvore geradora de custo mínimo do grafo.
+4. Qual o resultado da execucão do algoritmo de Dijkstra à partir do nó `D` do grafo?
