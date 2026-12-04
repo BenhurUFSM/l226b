@@ -56,7 +56,7 @@ O que será impresso em cada exercício se ao final cada pilha e cada fila forem
        f->n++;
    }
    ```
-   Dê a possível declaração de `struct fila` e `struct nó`, e a implementação da função de remoção, que retorna o próximo valor da fila ou `-1` se estiver varia.
+   Dê a possível declaração de `struct fila` e `struct nó`, e a implementação da função de remoção, que retorna o próximo valor da fila ou `-1` se estiver vazia.
 6. Refaça a questão acima, trocando "fila" por "pilha".
 7. Se um programa usa uma estrutura do tipo "deque", e todas as inserções feitas pelo programa são realizadas no final do deque, e todas as remoções no início, que estrutura de dados poderia ser usada pelo programa em substituição ao deque, sem prejuízo a seu funcionamento?
 
