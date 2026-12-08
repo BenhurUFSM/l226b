@@ -119,7 +119,10 @@ Os assuntos vistos em aula serão listados aqui.
 | conversas | 24nov-2dez | conversa individual com o professor, horário marcado após entrega final
 |    ex |  9dez | exame
 
-Tem uma lista de [exercícios adicionais](Complementos/exercicios_extras.md) em construção.
+Tem uma lista de [exercícios adicionais](Complementos/exercicios_extras.md).
+
+O exame será na **sala 376 (anexo B)**, dia **9/dez**, às **14h30**.
+É uma prova em papel, sem uso de computador.
 
 ## Bibliografia
 
